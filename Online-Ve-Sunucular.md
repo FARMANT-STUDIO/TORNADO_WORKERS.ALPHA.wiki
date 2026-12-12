@@ -20,7 +20,6 @@ Bu adres, oyuna zaten kayıtlı. Ayarlar'da görürsün.
 
 > **Not:** Sunucu ücretsiz olduğu için, 15 dakika kimse girmezse uyur. İlk giren kişi 50 saniye bekleyebilir. Bozuk değil, uyanıyor.
 
-52 satır gizlendi
 /kick Ahmet
 /say Herkes sığınağa!
 /limit 8
